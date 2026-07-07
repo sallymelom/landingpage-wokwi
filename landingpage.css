@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+:root {
+    --purple-neon: #a29bfe;
+    --wine-red: #5e1224;
+    --bright-red: #ff3e3e;
+    --bg-black: #020202;
+}
+
+body {
+    background-color: var(--bg-black);
+    color: var(--purple-neon);
+    font-family: 'Share Tech Mono', monospace;
+    margin: 0;
+    padding: 20px;
+    /* Efecto de líneas de escaneo */
+    background-image: linear-gradient(
+        rgba(17, 16, 68, 0) 50%, 
+        rgba(173, 39, 39, 0.4) 50%
+    ), 
+    linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+    background-size: 100% 3px, 2px 100%;
+    position: relative;
+}
+
+body::after {
+    content: " ";
+    position: fixed;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: radial-gradient(circle, rgba(162, 155, 254, 0.05) 0%, rgba(0,0,0,0) 80%);
+    pointer-events: none;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;    
+    margin-bottom: 10px;   
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+section, article {
+    border: 1px solid rgba(162, 155, 254, 0.4);
+    padding: 30px;
+    margin-bottom: 25px;
+    background: rgba(0, 0, 0, 0.6);
+    box-shadow: inset 0 0 15px rgba(162, 155, 254, 0.05);
+    position: relative;
+}
+
+
+section::before {
+    content: "SCANNING_V.01";
+    position: absolute;
+    top: 5px; right: 10px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    opacity: 0.6;
+}
+
+
+#simulador::before {
+    content: "LIVE_STREAM_OK";
+}
+
+#descripcion::before {
+    content: "DATABASE_INFO";
+}
+
+h1, h2, h3 {
+    color: var(--bright-red);
+    text-transform: uppercase;
+    border-bottom: 1px solid var(--wine-red);
+    padding-bottom: 10px;
+    text-shadow: 2px 2px 0px var(--wine-red);
+    margin-top: 0;
+}
+
+
+.miboton, .miboton-volver {
+    background: transparent;
+    border: 1px solid var(--purple-neon);
+    color: var(--purple-neon);
+    padding: 10px 20px;
+    font-family: 'Share Tech Mono', monospace;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+}
+
+.miboton:hover, .miboton-volver:hover {
+    background: var(--wine-red);
+    color: white;
+    box-shadow: 0 0 12px var(--bright-red);
+    border-color: var(--bright-red);
+}
+
+
+.volver-inicio {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0 20px 0;
+}
+
+img {
+    border: 1px solid var(--purple-neon);
+    filter: grayscale(1) contrast(1.2) brightness(0.9);
+    margin-top: 15px;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 10px rgba(162, 155, 254, 0.2);
+    transition: all 0.4s ease;
+    align-items: center;
+}
+
+img:hover {
+    filter: none;
+    outline: 2px solid var(--bright-red);
+    box-shadow: 0 0 20px rgba(255, 62, 62, 0.5);
+}
+
+/* FOOTER */
+footer {
+    border-top: 1px solid var(--wine-red);
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer-text {
+    font-size: 12px;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.mockup-container {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.mockup-window {
+    border: 2px solid var(--purple-neon);
+    background: rgba(0, 0, 0, 0.8);
+    box-shadow: 0 0 15px rgba(162, 155, 254, 0.3);
+    position: relative;
+    padding: 10px;
+    max-width: 100%;
+}
+
+.wokwi-gif {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    filter: none;
+    border: 1px solid var(--wine-red);
+}
+
+.wokwi-gif:hover {
+    outline: 2px solid var(--bright-red);
+    box-shadow: 0 0 20px rgba(255, 62, 62, 0.5);
+}
